@@ -22,6 +22,23 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [1.0.3] - 2026-12-05
+
+- TAG: [v1.0.3][1.0.3t]
+- COVERAGE: 98.70% -- 76/77 lines in 7 files
+- BRANCH COVERAGE: 81.25% -- 13/16 branches in 7 files
+- 44.44% documented
+
+### Changed
+
 - [kc] kettle-jem/template: updated 83 project files since the last release:
   - code and tests (2)
   - configuration (2)
@@ -48,8 +65,6 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261204-002 - Gated the `AGENTS.md` `autoload` loading
   guidance on Ruby `>= 3.2` (and single-threaded CLIs), recommending eager `require_relative` (`require` on `< 1.9.2`) for multi-threaded `< 3.2` or TruffleRuby libraries.
 
-### Deprecated
-
 ### Removed
 
 - kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
@@ -59,8 +74,6 @@ Please file a bug if you notice a violation of semantic versioning.
 ### Fixed
 
 - kettle-jem-template-20261204-003 - Replaced safe navigation (`spec&.version`) in `gemfiles/modular/style_local.gemfile` with Ruby 2.0-compatible guard clauses so RuboCop-LTS no longer reports `Lint/Syntax` errors on projects targeting Ruby < 2.3.
-
-### Security
 
 ## [1.0.2] - 2026-10-01
 
@@ -153,6 +166,8 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - Avoid shared per-call state when suppressing duplicate include and extend operations.
 
-[Unreleased]: https://github.com/galtzo-floss/include_with_respect/compare/v1.0.2...HEAD
+[Unreleased]: https://github.com/galtzo-floss/include_with_respect/compare/v1.0.3...HEAD
+[1.0.3]: https://github.com/galtzo-floss/include_with_respect/compare/v1.0.2...v1.0.3
+[1.0.3t]: https://github.com/galtzo-floss/include_with_respect/releases/tag/v1.0.3
 [1.0.2]: https://github.com/galtzo-floss/include_with_respect/compare/f2dbc76c7facabc351a17fddf60d7ba0a27a3554...v1.0.2
 [1.0.2t]: https://github.com/galtzo-floss/include_with_respect/releases/tag/v1.0.2
